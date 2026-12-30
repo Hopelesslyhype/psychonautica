@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en" class="phone">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' blob:; worker-src 'self' blob:; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; media-src 'self' data: blob:; font-src 'self' data: blob:; connect-src 'self' data: blob:; form-action 'none'; base-uri 'none'">
+<meta name="robots" content="noindex,nofollow">
+<meta name="theme-color" content="#1d2427">
+<script>let ICON_ID = 'a'; try { ICON_ID = (/^([a-f]|own)$/.exec(localStorage.getItem('icon')) || ['a'])[0]; } catch { } document.write(`<link rel="manifest" href="app-${ICON_ID}.webmanifest"><link rel="icon" href="icons/${ICON_ID === 'own' ? 'own' : ICON_ID + '-192'}.png">`);</script>
+<title>Psychonautica</title>
+<link rel="stylesheet" href="app.css">
+<link rel="stylesheet" href="pocket.css">
+<link rel="stylesheet" href="own.css">
+</head>
+<body>
+<main id="home">
+  <header id="ptop"><h1>Psychonautica</h1><button id="add" class="main">Add</button></header>
+  <div id="notice" hidden role="status"></div>
+  <section id="view-lib"><div id="now"></div><div id="books"></div><p id="room" class="mute"></p></section>
+  <section id="view-hl" hidden><div class="hlbar"><input id="hl-find" type="search" placeholder="Search your highlights" aria-label="Search your highlights"><button id="hl-send">Send to computer</button></div><div id="hl-list"></div></section>
+</main>
+<nav id="dock" aria-label="Views"><button id="tab-lib" aria-current="page">Library</button><button id="tab-hl">Highlights <span id="hl-count"></span></button><button id="tab-look">Look</button></nav>
+<section id="reader" hidden aria-label="Reader">
+  <div class="rbar" id="rtop"><button id="r-back" aria-label="Back to library">←</button><strong id="r-title"></strong><button id="r-toc">Contents</button><button id="r-size" aria-label="Size, font and colors">Aa</button></div>
+  <div id="mid"><div id="stage" tabindex="0"><div id="flow"></div><div id="sheet"></div><p id="stage-msg" hidden></p></div></div>
+  <div class="rbar" id="rbot"><span class="seg" role="group" aria-label="How to show this book"><button id="m-text">Text</button><button id="m-page">Page</button></span><input id="r-slide" type="range" min="0" value="0" aria-label="Place in book"><span id="r-where"></span></div>
+  <div class="vbar" id="loud" hidden><button id="l-back" aria-label="Back one line"><svg viewBox="0 0 24 24"><path d="M19 5v14l-10-7zM5 5h3v14H5z"/></svg></button><button id="l-play" class="play" aria-label="Play"></button><button id="l-fwd" aria-label="Skip one line"><svg viewBox="0 0 24 24"><path d="M5 5v14l10-7zM16 5h3v14h-3z"/></svg></button><span id="l-say" role="status"></span><select id="l-rate" aria-label="Speed"></select><button id="l-follow">Follow</button></div>
+  <div class="vbar" id="tape" hidden><button id="t-back" aria-label="Back 10 seconds">−10</button><button id="t-play" class="play" aria-label="Play"></button><button id="t-fwd" aria-label="Forward 10 seconds">+10</button><input id="t-slide" type="range" min="0" max="1" step="0.1" value="0" aria-label="Place in the recording"><span id="t-time"></span><select id="t-rate" aria-label="Speed"></select><button id="t-follow">Follow</button></div>
+  <div id="pick" hidden role="toolbar" aria-label="Highlight color"></div>
+</section>
+<dialog id="dlg"></dialog>
+<div id="toast" role="status"></div>
+<div hidden><input id="file-in" type="file" multiple><canvas id="art"></canvas><canvas id="fx"></canvas><div id="banner"></div><div id="resurface"></div><div id="res-card"></div><button id="add-files"></button><button id="add-folder"></button><button id="r-prev"></button><button id="r-next"></button><button id="r-loud"></button><button id="l-src"></button><button id="l-voice"></button><button id="l-x"></button><span id="l-sync"><button id="l-early"></button><button id="l-now"></button><button id="l-late"></button></span><div id="side"><div id="s-body"></div></div><div id="chapend"></div><div id="wayback"></div><div id="tube"><div id="tube-box"></div><p id="tube-say"></p><div id="tube-more"></div></div></div>
+<audio id="voice" preload="metadata"></audio>
+<script src="vendor/jszip.min.js"></script>
+<script src="core.js"></script>
+<script src="store.js"></script>
+<script src="mend.js"></script>
+<script src="quiet.js"></script>
+<script src="books.js"></script>
+<script src="reader.js"></script>
+<script src="themes.js"></script>
+<script src="extras.js"></script>
+<script src="companion.js"></script>
+<script src="talk.js"></script>
+<script src="aloud.js"></script>
+<script src="figs.js"></script>
+<script src="app.js"></script>
+<script src="install.js"></script>
+<script src="pocket.js"></script>
+</body>
+</html>

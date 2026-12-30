@@ -1,0 +1,3 @@
+#own{background:var(--panel);border-radius:14px;padding:18px 16px;margin-bottom:24px}#own h2{font-size:21px;margin-bottom:4px}#own p{margin:0 0 12px}#own .main{width:100%;min-height:52px;font-size:17px}
+.icons{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin:0 0 16px}.icons button{display:grid;justify-items:center;gap:6px;height:auto;padding:10px 4px;font-size:13px;line-height:1.2;white-space:normal;border-width:2px}.icons img{width:64px;height:64px;border-radius:14px}.icons [aria-checked=true]{border-color:var(--accent);outline:2px solid var(--accent)}
+#notice .main{margin-left:8px}

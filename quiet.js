@@ -1,0 +1,3 @@
+// The phone keeps only books, voices and highlights. Parts of the computer app that the reading code still mentions are silent here.
+const quiet = o => new Proxy(o, { get: (t, k) => k in t ? t[k] : () => undefined });
+const Worm = quiet({ stepping: 1, cache: null }), Lamps = quiet({}), Quiz = quiet({ run: null }), Quests = quiet({ on: null, scenes: [] }), Camp = quiet({ on: [] }), Trail = quiet({}), Sampler = quiet({ begun: null }), Gist = quiet({ fits: () => true }), Shelves = quiet({ pick: L => L }), Share = quiet({}), Topics = quiet({}), Again = quiet({}), Study = quiet({}), Polish = quiet({}), Relics = quiet({}), Saga = quiet({}), Keep = quiet({}), Hero = quiet({}), Projects = quiet({ list: () => [] }), Flash = quiet({}), Atlas = quiet({});
